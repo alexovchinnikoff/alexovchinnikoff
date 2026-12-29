@@ -8,7 +8,6 @@
    @AlexanderOv4
 
 Hi, hi, hi, there 👋
-About me in brief:
 Junior manual QA engineer developing in automation:
 ⚡ Experienced in complex systems (from rovers to web-applications), skilled in identifying subtle issues and creating clear bug reports for development.
 💼 Tech-stack: Charles Devtools Postman Swagger REST API JSON XML HTML CSS Android Studio Python Pytest Playwright Allure PostgreSQL Yougile Test IT YouTrack Figma Miro
